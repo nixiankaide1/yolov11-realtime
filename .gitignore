@@ -1,0 +1,50 @@
+# Models and large binaries
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# FFmpeg
+FFmpeg/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Output directories
+detection_results/
+test_export.xlsx
+test_export*.csv
+
+# Claude Code
+.claude/
+
+# Environment
+.pixi/
+py311/
+*.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset (large files)
+hand-keypoints/images/
+hand-keypoints/labels/
