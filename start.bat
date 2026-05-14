@@ -1,13 +1,13 @@
 @echo off
 chcp 65001 >nul
-echo 正在启动 YOLOv11 实时识别系统（Pixi 环境）...
+echo Starting YOLOv11 Real-time Detection (Pixi)...
 cd /d %~dp0
 pixi run python app.py
 if %errorlevel% neq 0 (
     echo.
-    echo 启动失败！请确保：
-    echo   1. 已运行 pixi install 安装环境
-    echo   2. 当前目录包含 pixi.toml 文件
+    echo Startup failed. Ensure:
+    echo   1. Run 'pixi install' first
+    echo   2. pixi.toml exists in current directory
     echo.
     pause
 )
